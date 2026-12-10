@@ -89,7 +89,8 @@ print("\nPredictions for new hours", new_hours.flatten(), "=>", np.round(pred_ne
 ```
 
 ## Output:
-<img width="349" height="348" alt="image" src="https://github.com/user-attachments/assets/b55c2099-a649-495c-8e95-9e3e33004dcd" />
+<img width="345" height="305" alt="image" src="https://github.com/user-attachments/assets/6b29b562-213c-43de-88f4-1fa5ebd0699e" />
+
 <img width="793" height="500" alt="Screenshot 2026-10-29 141602" src="https://github.com/user-attachments/assets/9e8df58f-b8a5-492e-9527-0c401967216f" />
 <img width="716" height="497" alt="Screenshot 2026-10-29 141631" src="https://github.com/user-attachments/assets/365ad6a1-fa5b-40ef-b9e5-0abc093d2e32" />
 
